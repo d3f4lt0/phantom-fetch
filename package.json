@@ -1,0 +1,38 @@
+{
+  "name": "phantom-fetch",
+  "version": "0.1.0",
+  "description": "Stealth HTTP client for Node.js — bypass bot detection by mimicking real browser fingerprints",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "fetch",
+    "http",
+    "stealth",
+    "bot-detection",
+    "fingerprint",
+    "browser",
+    "scraping",
+    "headless",
+    "anti-bot"
+  ],
+  "author": "d3f4lt0",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
